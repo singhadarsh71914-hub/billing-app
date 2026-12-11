@@ -2,6 +2,8 @@
 
 A desktop billing/receipt generator for a single retail shop, built with Electron + React + TypeScript + Vite + Tailwind CSS, powered by a local SQLite database.
 
+> **Windows Installer (v1.0.0):** Download [`BillingApp.Setup.1.0.0.exe`](https://github.com/singhadarsh71914-hub/billing-app/releases/download/v1.0.0/BillingApp.Setup.1.0.0.exe) from [GitHub Releases](https://github.com/singhadarsh71914-hub/billing-app/releases/tag/v1.0.0).
+
 ---
 
 ## Tech Stack

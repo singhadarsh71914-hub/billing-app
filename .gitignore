@@ -1,0 +1,11 @@
+﻿node_modules/
+dist/
+dist-electron/
+release/
+*.tsbuildinfo
+.env*
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.log
